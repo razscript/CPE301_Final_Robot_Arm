@@ -16,6 +16,9 @@ joysticks. Pressing D2 again stops joystick updates and leaves the servos at
 their last commanded positions in the blue wait state. D2 processing can be
 delayed during a voice gesture; see the voice section below.
 
+## Video Presentation
+([Watch presentation on YouTube](https://www.youtube.com/watch?v=h-RftS-GDvY))
+
 ## Control flow
 
 ```mermaid
