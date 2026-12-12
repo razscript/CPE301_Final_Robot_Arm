@@ -1,6 +1,6 @@
 // Final Project: Robot Arm Controller with Dual Joysticks and LCD Display
-// Author: [Your Name]
-// Date: [Date]
+// Author: Ryan Stevens
+// Date: 12/11/2026
 //
 // Controls a robotic arm using two joysticks and displays status on an LCD.
 // Uses the PCA9685 PWM driver to control servo motors for the arm's base, lift, reach, and claw.
