@@ -187,6 +187,7 @@ Train the sensor's custom command slots with phrases of your choice. Commands ar
 
 | Command ID | Command Phrase | Robot Arm Does |
 | --- | ---: | --- |
+| * | Hello Robot or Hello Dummy | Starts Voice Commands |
 | 5 | Make Claw Open | Opens the claw |
 | 6 | Make Claw Close | Closed the claw |
 | 7 | Reach Backwards 30 Degrees | Moves arm backwards |
